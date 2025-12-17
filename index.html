@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 23</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 23: Dando Conselhos a um Amigo 🇮🇹<br>(Dare Consigli a un Amico)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 23. Chegamos a um ponto da língua italiana onde a comunicação se torna mais sofisticada e educada. Hoje, vamos aprender a expressar desejos, dar conselhos e fazer pedidos de forma gentil, usando o <strong>Condizionale Semplice</strong> (Condicional Simples). Este tempo verbal é o equivalente do nosso futuro do pretérito ("eu gostaria", "você poderia", "ele faria"). Dominar o condicional é essencial para soar mais natural e educado, habilidades fundamentais para o nível B1. Ao final desta aula, você saberá como dar um conselho a um amigo ou fazer um pedido em um restaurante como um verdadeiro italiano. <em>Cominciamo? Io direi di sì!</em> (Começamos? Eu diria que sim!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Conselhos e Opiniões</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il consiglio</strong> <button class="audio-link" onclick="playAudio('Il consiglio')">🔊</button></td>
+    <td>O conselho<br><span class="ipa">/il konˈsiʎ.ʎo/</span><br><span class="pronuncia-guia">(Il con-SÍ-lho)</span></td>
+    <td><strong>Il dubbio</strong> <button class="audio-link" onclick="playAudio('Il dubbio')">🔊</button></td>
+    <td>A dúvida<br><span class="ipa">/il ˈdub.bjo/</span><br><span class="pronuncia-guia">(Il DÚB-bio)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il desiderio</strong> <button class="audio-link" onclick="playAudio('Il desiderio')">🔊</button></td>
+    <td>O desejo<br><span class="ipa">/il de.ziˈdɛ.rjo/</span><br><span class="pronuncia-guia">(Il de-zi-DÉ-rio)</span></td>
+    <td><strong>L'opinione</strong> <button class="audio-link" onclick="playAudio('L\'opinione')">🔊</button></td>
+    <td>A opinião<br><span class="ipa">/lo.piˈnjo.ne/</span><br><span class="pronuncia-guia">(Lo-pi-NIÔ-ne)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'ipotesi</strong> <button class="audio-link" onclick="playAudio('L\'ipotesi')">🔊</button></td>
+    <td>A hipótese<br><span class="ipa">/liˈpɔ.te.zi/</span><br><span class="pronuncia-guia">(Li-PÓ-te-zi)</span></td>
+    <td><strong>Secondo me</strong> <button class="audio-link" onclick="playAudio('Secondo me')">🔊</button></td>
+    <td>Na minha opinião<br><span class="ipa">/seˈkon.do me/</span><br><span class="pronuncia-guia">(Se-CÔN-do mé)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il problema</strong> <button class="audio-link" onclick="playAudio('Il problema')">🔊</button></td>
+    <td>O problema<br><span class="ipa">/il proˈblɛ.ma/</span><br><span class="pronuncia-guia">(Il pro-BLÉ-ma)</span></td>
+    <td><strong>Al posto tuo</strong> <button class="audio-link" onclick="playAudio('Al posto tuo')">🔊</button></td>
+    <td>No seu lugar<br><span class="ipa">/al ˈpɔ.sto ˈtu.o/</span><br><span class="pronuncia-guia">(Al PÓS-to TÚ-o)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La soluzione</strong> <button class="audio-link" onclick="playAudio('La soluzione')">🔊</button></td>
+    <td>A solução<br><span class="ipa">/la so.lutˈtsjo.ne/</span><br><span class="pronuncia-guia">(La so-lu-TSIÔ-ne)</span></td>
+    <td><strong>Forse</strong> <button class="audio-link" onclick="playAudio('Forse')">🔊</button></td>
+    <td>Talvez<br><span class="ipa">/ˈfor.se/</span><br><span class="pronuncia-guia">(FÓR-se)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Sbagliare</strong> <button class="audio-link" onclick="playAudio('Sbagliare')">🔊</button></td>
+    <td>Errar<br><span class="ipa">/zbaʎˈʎa.re/</span><br><span class="pronuncia-guia">(Zba-LHIÁ-re)</span></td>
+    <td><strong>Magari</strong> <button class="audio-link" onclick="playAudio('Magari')">🔊</button></td>
+    <td>Talvez / Quem dera<br><span class="ipa">/maˈɡa.ri/</span><br><span class="pronuncia-guia">(Ma-GÁ-ri)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Decidere</strong> <button class="audio-link" onclick="playAudio('Decidere')">🔊</button></td>
+    <td>Decidir<br><span class="ipa">/deˈtʃi.de.re/</span><br><span class="pronuncia-guia">(De-TCHÍ-de-re)</span></td>
+    <td><strong>Probabilmente</strong> <button class="audio-link" onclick="playAudio('Probabilmente')">🔊</button></td>
+    <td>Provavelmente<br><span class="ipa">/pro.ba.bilˈmen.te/</span><br><span class="pronuncia-guia">(Pro-ba-bil-MÊN-te)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Preoccuparsi</strong> <button class="audio-link" onclick="playAudio('Preoccuparsi')">🔊</button></td>
+    <td>Preocupar-se<br><span class="ipa">/pre.ok.kuˈpar.si/</span><br><span class="pronuncia-guia">(Pre-ok-ku-PÁR-si)</span></td>
+    <td><strong>Difficile</strong> <button class="audio-link" onclick="playAudio('Difficile')">🔊</button></td>
+    <td>Difícil<br><span class="ipa">/difˈfi.tʃi.le/</span><br><span class="pronuncia-guia">(Dif-FÍ-tchi-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Suggerire</strong> <button class="audio-link" onclick="playAudio('Suggerire')">🔊</button></td>
+    <td>Sugerir<br><span class="ipa">/sud.dʒeˈri.re/</span><br><span class="pronuncia-guia">(Su-dje-RÍ-re)</span></td>
+    <td><strong>Facile</strong> <button class="audio-link" onclick="playAudio('Facile')">🔊</button></td>
+    <td>Fácil<br><span class="ipa">/ˈfa.tʃi.le/</span><br><span class="pronuncia-guia">(FÁ-tchi-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Accettare</strong> <button class="audio-link" onclick="playAudio('Accettare')">🔊</button></td>
+    <td>Aceitar<br><span class="ipa">/at.tʃetˈta.re/</span><br><span class="pronuncia-guia">(A-tchet-TÁ-re)</span></td>
+    <td><strong>Possibile</strong> <button class="audio-link" onclick="playAudio('Possibile')">🔊</button></td>
+    <td>Possível<br><span class="ipa">/posˈsi.bi.le/</span><br><span class="pronuncia-guia">(Pos-SÍ-bi-le)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Il Condizionale Semplice</h4>
+  <p>O condicional é o modo da gentileza, dos desejos e das hipóteses. Corresponde ao nosso futuro do pretérito ("eu faria", "você poderia", "nós gostaríamos").</p>
+  
+  <h4>Quando Usar o Condizionale?</h4>
+   <ol>
+       <li><strong>Para Fazer Pedidos de Forma Gentil e Educada:</strong>
+           <ul><li><strong>Vorrei</strong> un caffè, per favore. (Eu gostaria de um café, por favor.) - <em>Mais educado que "Voglio un caffè".</em></li></ul>
+       </li>
+       <li><strong>Para Dar Conselhos:</strong>
+            <ul><li>Al posto tuo, <strong>parlerei</strong> con lui. (No seu lugar, eu falaria com ele.)</li></ul>
+       </li>
+       <li><strong>Para Expressar um Desejo:</strong>
+            <ul><li><strong>Mi piacerebbe</strong> andare in Italia. (Eu gostaria de ir à Itália.)</li></ul>
+       </li>
+       <li><strong>Para Expressar uma Dúvida ou uma Hipótese:</strong>
+            <ul><li>Non so cosa farei senza di te. (Não sei o que faria sem você.)</li></ul>
+       </li>
+   </ol>
+
+  <h4>Como Formar o Condizionale Regular</h4>
+  <p>A boa notícia é que a raiz (o tema) do Condicional é a <strong>mesma do Futuro Simples</strong>. As desinências são diferentes e muito regulares.</p>
+    <table>
+        <tr><th>Pessoa</th><th>Desinência</th><th>PARLARE (parler-)</th><th>PRENDERE (prender-)</th><th>DORMIRE (dormir-)</th></tr>
+        <tr><td>Io</td><td><strong>-ei</strong></td><td>parler<strong>ei</strong></td><td>prender<strong>ei</strong></td><td>dormir<strong>ei</strong></td></tr>
+        <tr><td>Tu</td><td><strong>-esti</strong></td><td>parler<strong>esti</strong></td><td>prender<strong>esti</strong></td><td>dormir<strong>esti</strong></td></tr>
+        <tr><td>Lui/Lei</td><td><strong>-ebbe</strong></td><td>parler<strong>ebbe</strong></td><td>prender<strong>ebbe</strong></td><td>dormir<strong>ebbe</strong></td></tr>
+        <tr><td>Noi</td><td><strong>-emmo</strong></td><td>parler<strong>emmo</strong></td><td>prender<strong>emmo</strong></td><td>dormir<strong>emmo</strong></td></tr>
+        <tr><td>Voi</td><td><strong>-este</strong></td><td>parler<strong>este</strong></td><td>prender<strong>este</strong></td><td>dormir<strong>este</strong></td></tr>
+        <tr><td>Loro</td><td><strong>-ebbero</strong></td><td>parler<strong>ebbero</strong></td><td>prender<strong>ebbero</strong></td><td>dormir<strong>ebbero</strong></td></tr>
+    </table>
+
+    <h4>Verbos Irregulares no Condizionale</h4>
+    <p>Os verbos que são irregulares no Futuro também são irregulares no Condicional, e usam a <strong>mesma raiz irregular</strong>.</p>
+     <table>
+        <tr><th>Infinitivo</th><th>Raiz Irregular</th><th>Io (Eu)</th><th>Lui/Lei (Ele/Ela)</th></tr>
+        <tr><td><strong>Essere</strong></td><td><strong>sar-</strong></td><td><strong>sarei</strong> <button class="audio-link" onclick="playAudio('sarei')">🔊</button></td><td><strong>sarebbe</strong> <button class="audio-link" onclick="playAudio('sarebbe')">🔊</button></td></tr>
+        <tr><td><strong>Avere</strong></td><td><strong>avr-</strong></td><td><strong>avrei</strong> <button class="audio-link" onclick="playAudio('avrei')">🔊</button></td><td><strong>avrebbe</strong> <button class="audio-link" onclick="playAudio('avrebbe')">🔊</button></td></tr>
+        <tr><td><strong>Andare</strong></td><td><strong>andr-</strong></td><td><strong>andrei</strong> <button class="audio-link" onclick="playAudio('andrei')">🔊</button></td><td><strong>andrebbe</strong> <button class="audio-link" onclick="playAudio('andrebbe')">🔊</button></td></tr>
+        <tr><td><strong>Fare</strong></td><td><strong>far-</strong></td><td><strong>farei</strong> <button class="audio-link" onclick="playAudio('farei')">🔊</button></td><td><strong>farebbe</strong> <button class="audio-link" onclick="playAudio('farebbe')">🔊</button></td></tr>
+        <tr><td><strong>Potere</strong></td><td><strong>potr-</strong></td><td><strong>potrei</strong> <button class="audio-link" onclick="playAudio('potrei')">🔊</button></td><td><strong>potrebbe</strong> <button class="audio-link" onclick="playAudio('potrebbe')">🔊</button></td></tr>
+        <tr><td><strong>Dovere</strong></td><td><strong>dovr-</strong></td><td><strong>dovrei</strong> <button class="audio-link" onclick="playAudio('dovrei')">🔊</button></td><td><strong>dovrebbe</strong> <button class="audio-link" onclick="playAudio('dovrebbe')">🔊</button></td></tr>
+        <tr><td><strong>Volere</strong></td><td><strong>vorr-</strong></td><td><strong>vorrei</strong> <button class="audio-link" onclick="playAudio('vorrei')">🔊</button></td><td><strong>vorrebbe</strong> <button class="audio-link" onclick="playAudio('vorrebbe')">🔊</button></td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Ho un problema e non so cosa fare. Mi daresti un consiglio? <button class="audio-link" onclick="playAudio('Ho un problema e non so cosa fare. Mi daresti un consiglio?')">🔊</button></td><td><span class="ipa">/ɔ um proˈblɛ.ma e non sɔ ˈkɔ.za ˈfa.re mi daˈre.sti un konˈsiʎ.ʎo/</span><br><span class="pronuncia-guia">(Ó um pro-BLÉ-ma e non só CÓ-za FÁ-re. Mi da-RÉS-ti un con-SÍ-lho?)</span></td><td>Tenho um problema e não sei o que fazer. Você me daria um conselho?</td></tr>
+    <tr><td>2. Certo. Secondo me, dovresti parlargli. <button class="audio-link" onclick="playAudio('Certo. Secondo me, dovresti parlargli.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to seˈkon.do me doˈvrɛ.sti parˈlar.ʎi/</span><br><span class="pronuncia-guia">(TCHÉR-to. Se-CÔN-do mé, do-VRÉS-ti par-LÁR-lhi)</span></td><td>Claro. Na minha opinião, você deveria falar com ele.</td></tr>
+    <tr><td>3. Al posto tuo, non farei così. <button class="audio-link" onclick="playAudio('Al posto tuo, non farei così.')">🔊</button></td><td><span class="ipa">/al ˈpɔ.sto ˈtu.o non faˈrɛi koˈsi/</span><br><span class="pronuncia-guia">(Al PÓS-to TÚ-o, non fa-RÉI co-ZÍ)</span></td><td>No seu lugar, eu não faria assim.</td></tr>
+    <tr><td>4. Vorrei un caffè e un cornetto, per favore. <button class="audio-link" onclick="playAudio('Vorrei un caffè e un cornetto, per favore.')">🔊</button></td><td><span class="ipa">/vorˈrɛi un kafˈfɛ e un korˈnet.to per faˈvo.re/</span><br><span class="pronuncia-guia">(Vor-RÉI un caf-FÉ e un cor-NÉT-to, per fa-VÔ-re)</span></td><td>Eu gostaria de um café e um croissant, por favor.</td></tr>
+    <tr><td>5. Potresti chiudere la finestra? Ho freddo. <button class="audio-link" onclick="playAudio('Potresti chiudere la finestra? Ho freddo.')">🔊</button></td><td><span class="ipa">/poˈtre.sti ˈkju.de.re la fiˈnɛ.stra ɔ ˈfred.do/</span><br><span class="pronuncia-guia">(Po-TRÉS-ti QUIÚ-de-re la fi-NÉS-tra? Ó FRÉD-do)</span></td><td>Você poderia fechar a janela? Estou com frio.</td></tr>
+    <tr><td>6. Mi piacerebbe molto visitare la Sicilia. <button class="audio-link" onclick="playAudio('Mi piacerebbe molto visitare la Sicilia.')">🔊</button></td><td><span class="ipa">/mi pja.tʃeˈrɛb.be ˈmol.to vi.ziˈta.re la siˈtʃi.lja/</span><br><span class="pronuncia-guia">(Mi pia-tche-RÉB-be MÓL-to vi-zi-TÁ-re la si-TCHÍ-lia)</span></td><td>Eu gostaria muito de visitar a Sicília.</td></tr>
+    <tr><td>7. Cosa vorresti fare stasera? <button class="audio-link" onclick="playAudio('Cosa vorresti fare stasera?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za vorˈrɛ.sti ˈfa.re staˈse.ra/</span><br><span class="pronuncia-guia">(CÓ-za vor-RÉS-ti FÁ-re sta-SÊ-ra?)</span></td><td>O que você gostaria de fazer esta noite?</td></tr>
+    <tr><td>8. Andremmo volentieri al cinema. <button class="audio-link" onclick="playAudio('Andremmo volentieri al cinema.')">🔊</button></td><td><span class="ipa">/anˈdrɛm.mo vo.lenˈtjɛ.ri al ˈtʃi.ne.ma/</span><br><span class="pronuncia-guia">(An-DRÊM-mo vo-len-TIÉ-ri al TCHÍ-ne-ma)</span></td><td>Nós iríamos com prazer ao cinema.</td></tr>
+    <tr><td>9. Scusi, mi saprebbe dire che ore sono? <button class="audio-link" onclick="playAudio('Scusi, mi saprebbe dire che ore sono?')">🔊</button></td><td><span class="ipa">/ˈsku.zi mi saˈprɛb.be ˈdi.re ke ˈo.re ˈso.no/</span><br><span class="pronuncia-guia">(SCÚ-zi, mi sa-PRÉB-be DÍ-re ke Ô-re SÔ-no?)</span></td><td>Com licença, o senhor saberia me dizer que horas são?</td></tr>
+    <tr><td>10. Sarei molto felice se tu venissi alla mia festa. <button class="audio-link" onclick="playAudio('Sarei molto felice se tu venissi alla mia festa.')">🔊</button></td><td><span class="ipa">/saˈrɛi ˈmol.to feˈli.tʃe se tu veˈnis.si ˈal.la ˈmi.a ˈfɛ.sta/</span><br><span class="pronuncia-guia">(Sa-RÉI MÓL-to fe-LÍ-tche se tu ve-NÍS-si ÁL-la MÍ-a FÉS-ta)</span></td><td>Eu ficaria muito feliz se você viesse à minha festa.</td></tr>
+    <tr><td>11. Potremmo andare a mangiare una pizza, che ne dici? <button class="audio-link" onclick="playAudio('Potremmo andare a mangiare una pizza, che ne dici?')">🔊</button></td><td><span class="ipa">/poˈtrɛm.mo anˈda.re a manˈdʒa.re ˈu.na ˈpit.tsa ke ne ˈdi.tʃi/</span><br><span class="pronuncia-guia">(Po-TRÊM-mo an-DÁ-re a man-DJÁ-re Ú-na PÍT-tsa, ke ne DÍ-tchi?)</span></td><td>Poderíamos ir comer uma pizza, o que você me diz?</td></tr>
+    <tr><td>12. Sarebbe un'ottima idea! <button class="audio-link" onclick="playAudio('Sarebbe un\'ottima idea!')">🔊</button></td><td><span class="ipa">/saˈrɛb.be uˈnɔt.ti.ma iˈdɛ.a/</span><br><span class="pronuncia-guia">(Sa-RÉB-be u-NÓT-ti-ma i-DÉ-a!)</span></td><td>Seria uma ótima ideia!</td></tr>
+    <tr><td>13. Cosa faresti al mio posto? <button class="audio-link" onclick="playAudio('Cosa faresti al mio posto?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za faˈre.sti al ˈmi.o ˈpɔ.sto/</span><br><span class="pronuncia-guia">(CÓ-za fa-RÉS-ti al MÍ-o PÓS-to?)</span></td><td>O que você faria no meu lugar?</td></tr>
+    <tr><td>14. Non saprei cosa consigliarti, è una decisione difficile. <button class="audio-link" onclick="playAudio('Non saprei cosa consigliarti, è una decisione difficile.')">🔊</button></td><td><span class="ipa">/non saˈprɛi ˈkɔ.za kon.siʎˈʎar.ti ɛ ˈu.na de.tʃiˈzjo.ne difˈfi.tʃi.le/</span><br><span class="pronuncia-guia">(Non sa-PRÉI CÓ-za con-si-LHIÁR-ti, é Ú-na de-tchi-ZIÔ-ne dif-FÍ-tchi-le)</span></td><td>Eu não saberia o que te aconselhar, é uma decisão difícil.</td></tr>
+    <tr><td>15. I miei genitori vorrebbero un nipotino. <button class="audio-link" onclick="playAudio('I miei genitori vorrebbero un nipotino.')">🔊</button></td><td><span class="ipa">/i ˈmjɛ.i dʒe.niˈto.ri vorˈrɛb.be.ro un ni.poˈti.no/</span><br><span class="pronuncia-guia">(I miêi dje-ni-TÔ-ri vor-RÉB-be-ro un ni-po-TÍ-no)</span></td><td>Meus pais gostariam de um netinho.</td></tr>
+    <tr><td>16. Dovreste studiare di più se volete passare l'esame. <button class="audio-link" onclick="playAudio('Dovreste studiare di più se volete passare l\'esame.')">🔊</button></td><td><span class="ipa">/doˈvrɛ.ste stuˈdja.re di ˈpju se voˈle.te pasˈsa.re leˈza.me/</span><br><span class="pronuncia-guia">(Do-VRÉS-te stu-DIÁ-re di piú se vo-LÊ-te pas-SÁ-re le-ZÁ-me)</span></td><td>Vocês deveriam estudar mais se querem passar na prova.</td></tr>
+    <tr><td>17. Mi presteresti la tua macchina? <button class="audio-link" onclick="playAudio('Mi presteresti la tua macchina?')">🔊</button></td><td><span class="ipa">/mi pre.steˈre.sti la ˈtu.a ˈmak.ki.na/</span><br><span class="pronuncia-guia">(Mi pres-te-RÉS-ti la TÚ-a MÁK-ki-na?)</span></td><td>Você me emprestaria seu carro?</td></tr>
+    <tr><td>18. Te la presterei volentieri, ma non funziona. <button class="audio-link" onclick="playAudio('Te la presterei volentieri, ma non funziona.')">🔊</button></td><td><span class="ipa">/te la pre.steˈrɛi vo.lenˈtjɛ.ri ma non funˈtsjo.na/</span><br><span class="pronuncia-guia">(Te la pres-te-RÉI vo-len-TIÉ-ri, ma non fun-TSIÔ-na)</span></td><td>Eu a emprestaria a você com prazer, mas não está funcionando.</td></tr>
+    <tr><td>19. Sarebbe meglio partire presto domani mattina. <button class="audio-link" onclick="playAudio('Sarebbe meglio partire presto domani mattina.')">🔊</button></td><td><span class="ipa">/saˈrɛb.be ˈmɛʎ.ʎo parˈti.re ˈprɛ.sto doˈma.ni matˈti.na/</span><br><span class="pronuncia-guia">(Sa-RÉB-be MÉ-lho par-TÍ-re PRÉS-to do-MÁ-ni mat-TÍ-na)</span></td><td>Seria melhor partir cedo amanhã de manhã.</td></tr>
+    <tr><td>20. Probabilmente, senza il tuo aiuto non ce la farei. <button class="audio-link" onclick="playAudio('Probabilmente, senza il tuo aiuto non ce la farei.')">🔊</button></td><td><span class="ipa">/pro.ba.bilˈmen.te ˈsɛn.tsa il ˈtu.o aˈju.to non tʃe la faˈrɛi/</span><br><span class="pronuncia-guia">(Pro-ba-bil-MÊN-te, SÊN-tsa il TÚ-o a-IÚ-to non tche la fa-RÉI)</span></td><td>Provavelmente, sem a sua ajuda eu não conseguiria.</td></tr>
+    <tr><td>21. Cosa ne diresti di una passeggiata? <button class="audio-link" onclick="playAudio('Cosa ne diresti di una passeggiata?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za ne diˈre.sti di ˈu.na pas.sedˈdʒa.ta/</span><br><span class="pronuncia-guia">(CÓ-za ne di-RÉS-ti di Ú-na pas-se-DJÁ-ta?)</span></td><td>O que você diria de um passeio? (Que tal um passeio?)</td></tr>
+    <tr><td>22. Accetterei volentieri. <button class="audio-link" onclick="playAudio('Accetterei volentieri.')">🔊</button></td><td><span class="ipa">/at.tʃet.teˈrɛi vo.lenˈtjɛ.ri/</span><br><span class="pronuncia-guia">(A-tchet-te-RÉI vo-len-TIÉ-ri)</span></td><td>Eu aceitaria com prazer.</td></tr>
+    <tr><td>23. Non dovresti preoccuparti così tanto. <button class="audio-link" onclick="playAudio('Non dovresti preoccuparti così tanto.')">🔊</button></td><td><span class="ipa">/non doˈvrɛ.sti pre.ok.kuˈpar.ti koˈsi ˈtan.to/</span><br><span class="pronuncia-guia">(Non do-VRÉS-ti pre-ok-ku-PÁR-ti co-ZÍ TÁN-to)</span></td><td>Você не deveria se preocupar tanto.</td></tr>
+    <tr><td>24. Vorrei tanto essere in vacanza. <button class="audio-link" onclick="playAudio('Vorrei tanto essere in vacanza.')">🔊</button></td><td><span class="ipa">/vorˈrɛi ˈtan.to ˈɛs.se.re in vaˈkan.tsa/</span><br><span class="pronuncia-guia">(Vor-RÉI TÁN-to ÉS-se-re in va-CÁN-tsa)</span></td><td>Eu queria tanto estar de férias.</td></tr>
+    <tr><td>25. Magari! Anch'io ci andrei subito. <button class="audio-link" onclick="playAudio('Magari! Anch\'io ci andrei subito.')">🔊</button></td><td><span class="ipa">/maˈɡa.ri anˈki.o tʃi anˈdrɛi ˈsu.bi.to/</span><br><span class="pronuncia-guia">(Ma-GÁ-ri! An-KÍ-o tchi an-DRÉI SÚ-bi-to)</span></td><td>Quem dera! Eu também iria para lá agora mesmo.</td></tr>
+    <tr><td>26. Chi potrebbe aiutarmi con questo problema? <button class="audio-link" onclick="playAudio('Chi potrebbe aiutarmi con questo problema?')">🔊</button></td><td><span class="ipa">/ˈki poˈtrɛb.be a.juˈtar.mi kon ˈkwe.sto proˈblɛ.ma/</span><br><span class="pronuncia-guia">(Qui po-TRÉB-be a-iu-TÁR-mi con QUÊS-to pro-BLÉ-ma?)</span></td><td>Quem poderia me ajudar com este problema?</td></tr>
+    <tr><td>27. Forse Giovanni potrebbe. Prova a chiamarlo. <button class="audio-link" onclick="playAudio('Forse Giovanni potrebbe. Prova a chiamarlo.')">🔊</button></td><td><span class="ipa">/ˈfor.se dʒoˈvan.ni poˈtrɛb.be ˈprɔ.va a kjaˈmar.lo/</span><br><span class="pronuncia-guia">(FÓR-se Djo-VÁN-ni po-TRÉB-be. PRÓ-va a kia-MÁR-lo)</span></td><td>Talvez o Giovanni pudesse. Tente ligar para ele.</td></tr>
+    <tr><td>28. Ragazzi, dovreste fare meno rumore. <button class="audio-link" onclick="playAudio('Ragazzi, dovreste fare meno rumore.')">🔊</button></td><td><span class="ipa">/raˈɡat.tsi doˈvrɛ.ste ˈfa.re ˈme.no ruˈmo.re/</span><br><span class="pronuncia-guia">(Ra-GÁT-tsi, do-VRÉS-te FÁ-re MÊ-no ru-MÔ-re)</span></td><td>Pessoal, vocês deveriam fazer menos barulho.</td></tr>
+    <tr><td>29. Ti piacerebbe vivere in Italia? <button class="audio-link" onclick="playAudio('Ti piacerebbe vivere in Italia?')">🔊</button></td><td><span class="ipa">/ti pja.tʃeˈrɛb.be ˈvi.ve.re in iˈta.lja/</span><br><span class="pronuncia-guia">(Ti pia-tche-RÉB-be VÍ-ve-re in i-TÁ-lia?)</span></td><td>Você gostaria de morar na Itália?</td></tr>
+    <tr><td>30. Sì, mi piacerebbe da morire! <button class="audio-link" onclick="playAudio('Sì, mi piacerebbe da morire!')">🔊</button></td><td><span class="ipa">/ˈsi mi pja.tʃeˈrɛb.be da moˈri.re/</span><br><span class="pronuncia-guia">(Sì, mi pia-tche-RÉB-be da mo-RÍ-re!)</span></td><td>Sim, eu adoraria (gostaria de morrer)!</td></tr>
+    <tr><td>31. Senza occhiali, non vedrei niente. <button class="audio-link" onclick="playAudio('Senza occhiali, non vedrei niente.')">🔊</button></td><td><span class="ipa">/ˈsɛn.tsa okˈkja.li non veˈdrɛi ˈnjɛn.te/</span><br><span class="pronuncia-guia">(SÊN-tsa ok-KIÁ-li, non ve-DRÉI NIÊN-te)</span></td><td>Sem óculos, eu не enxergaria nada.</td></tr>
+    <tr><td>32. Ci sarebbe un tavolo per due persone? <button class="audio-link" onclick="playAudio('Ci sarebbe un tavolo per due persone?')">🔊</button></td><td><span class="ipa">/tʃi saˈrɛb.be un ˈta.vo.lo per ˈdu.e perˈso.ne/</span><br><span class="pronuncia-guia">(Tchi sa-RÉB-be un TÁ-vo-lo per DÚ-e per-SÔ-ne?)</span></td><td>Haveria uma mesa para duas pessoas?</td></tr>
+    <tr><td>33. Potrebbe portarmi il menù? <button class="audio-link" onclick="playAudio('Potrebbe portarmi il menù?')">🔊</button></td><td><span class="ipa">/poˈtrɛb.be porˈtar.mi il meˈnu/</span><br><span class="pronuncia-guia">(Po-TRÉB-be por-TÁR-mi il me-NÚ?)</span></td><td>(O senhor) poderia me trazer o cardápio?</td></tr>
+    <tr><td>34. Vorremmo ordinare adesso. <button class="audio-link" onclick="playAudio('Vorremmo ordinare adesso.')">🔊</button></td><td><span class="ipa">/vorˈrɛm.mo or.diˈna.re aˈdɛs.so/</span><br><span class="pronuncia-guia">(Vor-RÊM-mo or-di-NÁ-re a-DÉS-so)</span></td><td>Nós gostaríamos de pedir agora.</td></tr>
+    <tr><td>35. Saresti così gentile da aiutarmi? <button class="audio-link" onclick="playAudio('Saresti così gentile da aiutarmi?')">🔊</button></td><td><span class="ipa">/saˈre.sti koˈsi dʒenˈti.le da a.juˈtar.mi/</span><br><span class="pronuncia-guia">(Sa-RÉS-ti co-ZÍ djen-TÍ-le da a-iu-TÁR-mi?)</span></td><td>Você seria tão gentil de me ajudar?</td></tr>
+    <tr><td>36. Non penserei mai una cosa del genere. <button class="audio-link" onclick="playAudio('Non penserei mai una cosa del genere.')">🔊</button></td><td><span class="ipa">/non pen.seˈrɛi ˈmai ˈu.na ˈkɔ.za del ˈdʒɛ.ne.re/</span><br><span class="pronuncia-guia">(Non pen-se-RÉI mái Ú-na CÓ-za del DJÉ-ne-re)</span></td><td>Eu nunca pensaria uma coisa dessas.</td></tr>
+    <tr><td>37. Secondo te, cosa farebbero loro? <button class="audio-link" onclick="playAudio('Secondo te, cosa farebbero loro?')">🔊</button></td><td><span class="ipa">/seˈkon.do te ˈkɔ.za faˈrɛb.be.ro ˈlo.ro/</span><br><span class="pronuncia-guia">(Se-CÔN-do té, CÓ-za fa-RÉB-be-ro LÔ-ro?)</span></td><td>Na sua opinião, o que eles fariam?</td></tr>
+    <tr><td>38. Probabilmente non direbbero niente. <button class="audio-link" onclick="playAudio('Probabilmente non direbbero niente.')">🔊</button></td><td><span class="ipa">/pro.ba.bilˈmen.te non diˈrɛb.be.ro ˈnjɛn.te/</span><br><span class="pronuncia-guia">(Pro-ba-bil-MÊN-te non di-RÉB-be-ro NIÊN-te)</span></td><td>Provavelmente não diriam nada.</td></tr>
+    <tr><td>39. Mi daresti un passaggio? <button class="audio-link" onclick="playAudio('Mi daresti un passaggio?')">🔊</button></td><td><span class="ipa">/mi daˈre.sti um pasˈsad.dʒo/</span><br><span class="pronuncia-guia">(Mi da-RÉS-ti um pas-SÁ-djo?)</span></td><td>Você me daria uma carona?</td></tr>
+    <tr><td>40. Scusa, non potrei, la mia macchina è dal meccanico. <button class="audio-link" onclick="playAudio('Scusa, non potrei, la mia macchina è dal meccanico.')">🔊</button></td><td><span class="ipa">/ˈsku.za non poˈtrɛi la ˈmi.a ˈmak.ki.na ɛ dal mekˈka.ni.ko/</span><br><span class="pronuncia-guia">(SCÚ-za, non po-TRÉI, la MÍ-a MÁK-ki-na é dal mek-KÁ-ni-co)</span></td><td>Desculpe, eu не poderia, meu carro está no mecânico.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Potere di un Consiglio</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Nella cultura italiana, dare un consiglio è un atto di amicizia e partecipazione. Se un amico ha un problema, è quasi un dovere sociale offrirgli il proprio punto di vista. Frasi come "Secondo me, dovresti...", "Se fossi in te, farei..." o "Al posto tuo, parlerei con..." sono molto comuni. A volte, un consiglio può sembrare un'intrusione, ma quasi sempre nasce da un'intenzione genuina di aiutare. Certo, non tutti i consigli sono buoni. Bisognerebbe sempre pensare bene prima di parlare. Un buon amico non ti direbbe mai cosa fare, ma ti offrirebbe una prospettiva diversa. Ti aiuterebbe a vedere la situazione da un'altra angolazione. Potrebbe dirti: "Hai pensato a questa soluzione? Forse sarebbe meglio aspettare". Alla fine, la decisione è sempre tua, ma sapere di avere qualcuno che ti darebbe un consiglio sincero è un grande conforto.
+</p>
+<p><strong>Pergunta:</strong> De acordo com o texto, como um bom amigo daria um conselho?</p>
+<ol type="A">
+  <li>Dandoti un ordine diretto su cosa fare.</li>
+  <li>Offrendoti una prospettiva diversa e aiutandoti a vedere altre soluzioni, senza imporre la sua opinione.</li>
+  <li>Rifiutandosi di parlare del problema per non essere invadente.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Conjugue o verbo no Condicional: "Al posto tuo, (io/parlare) _________ con lui."</li>
+    <li>Complete com o verbo `potere` no Condicional: "_________ (tu) passarmi il sale, per favore?"</li>
+    <li>Conjugue o verbo no Condicional: "Noi (volere) _________ un tavolo vicino alla finestra."</li>
+    <li>Traduza para o italiano: "Ele não faria uma coisa dessas."</li>
+    <li>Complete com o verbo `essere` no Condicional: "_________ bello andare in vacanza tutti insieme."</li>
+    <li>Conjugue o verbo no Condicional: "Cosa (voi/fare) _________ con un milione di euro?"</li>
+    <li>Traduza para o italiano: "Eles deveriam ser mais educados."</li>
+    <li>Complete com o verbo `piacere` no Condicional: "Ti _________ venire al cinema con me?"</li>
+    <li>Traduza para o italiano: "Eu não saberia o que dizer."</li>
+    <li>Conjugue o verbo no Condicional: "Lui (andare) _________ in palestra, ma è troppo pigro."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `GH`</h4>
+  <p>Na aula 17, vimos como o `h` mantém o som duro de `c` antes de `e` e `i` (CHE/CHI = KE/KI). A mesma regra se aplica à letra `G`. O som de `GH` é sempre "duro", como o `g` em "gato" ou "agulha".</p>
+  <p>Isso é muito comum em verbos terminados em <strong>-GARE</strong> e <strong>-GERE</strong> quando conjugados no futuro ou no condicional, pois a raiz termina em `gh`.</p>
+  <ul>
+    <li><strong>PAGARE (pagar):</strong>
+      <ul>
+        <li>Futuro: pag<strong>herò</strong> (pa-gue-RÓ)</li>
+        <li>Condizionale: pag<strong>herei</strong> (pa-gue-RÉI)</li>
+      </ul>
+    </li>
+    <li><strong>SPIEGARE (explicar):</strong>
+       <ul>
+        <li>Futuro: spie<strong>gherò</strong> (spie-gue-RÓ)</li>
+        <li>Condizionale: spie<strong>gherei</strong> (spie-gue-RÉI)</li>
+      </ul>
+    </li>
+  </ul>
+   <p>Nunca pronuncie `GHE` ou `GHI` com som de "djê" ou "dji". O `h` serve exatamente para evitar isso!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Magari!</h4>
+  <p>A palavra <strong>"magari"</strong> é uma das mais versáteis e expressivas do italiano. Embora possa significar "talvez", seu uso mais comum é para expressar um desejo forte, quase um sonho. É o equivalente do nosso "quem dera!" ou "seria ótimo se...". Se um amigo te pergunta: "Ti piacerebbe vincere alla lotteria?" (Você gostaria de ganhar na loteria?), a resposta perfeita e muito italiana é um sonoro "Magari!". Significa "Claro que sim, seria um sonho!". Usar "magari" para responder a uma hipótese desejável mostra um grande nível de fluência e naturalidade na língua.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Condizionale Semplice</strong> é usado para expressar desejos, dar conselhos, fazer pedidos educados e formular hipóteses.</li>
+  <li>A raiz (tema) do condicional é a <strong>mesma do futuro simples</strong>.</li>
+  <li>As desinências regulares são: <strong>-ei, -esti, -ebbe, -emmo, -este, -ebbero</strong>.</li>
+  <li>Verbos como <em>essere, avere, fare, andare, potere, dovere, volere</em> são irregulares, mas seguem um padrão.</li>
+  <li><strong>Vorrei</strong> é a forma mais educada de pedir algo.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Um amigo seu não sabe se deve aceitar uma oferta de trabalho em outra cidade. Dê a ele um conselho em 3 frases. Na primeira, use "Secondo me...". Na segunda, use "Al posto tuo...". Na terceira, expresse uma possibilidade usando "potresti". Use o Condizionale em todas elas. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (Offrendoti una prospettiva diversa e aiutandoti a vedere altre soluzioni, senza imporre la sua opinione.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>parlerei</li>
+    <li>Potresti</li>
+    <li>vorremmo</li>
+    <li>Lui non farebbe una cosa del genere.</li>
+    <li>Sarebbe</li>
+    <li>fareste</li>
+    <li>Loro dovrebbero essere più educati.</li>
+    <li>piacerebbe</li>
+    <li>Non saprei cosa dire.</li>
+    <li>andrebbe</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
